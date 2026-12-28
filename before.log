@@ -1,0 +1,2 @@
+rollup 1.1.2 initial failure, quiet = false message = false exit = still watching
+rollup 2.18.1 recoverable failure reported, edit rebuilt = true still watching = true

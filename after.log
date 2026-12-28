@@ -1,0 +1,3 @@
+rollup 1.1.2 initial failure, quiet = false message = true exit = 1
+rollup 1.1.2 initial failure, quiet = true message = false exit = 1
+rollup 2.18.1 recoverable failure reported, edit rebuilt = true still watching = true
